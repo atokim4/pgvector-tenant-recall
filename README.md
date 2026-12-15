@@ -366,6 +366,10 @@ scripts/           throwaway Postgres (local-pg.sh), langchain-postgres end-to-e
 tests/             pytest
 ```
 
+## Need help migrating or fixing your app?
+
+If you want me to handle an API migration, Postgres/pgvector tuning or a web app bug fix directly in your codebase, I take fixed-price work on [Contra ($40 bug fix)](https://contra.com/s/mQ7PZrMU-bug-fixes-for-react-nextjs-vue-and-php-web-apps), [PeoplePerHour ($150 OpenAI migration)](https://www.peopleperhour.com/hourlie/x/1140172), [Upwork ($30 bug fix)](https://www.upwork.com/services/product/development-it-a-bug-fixed-in-your-react-vue-next-js-or-node-js-web-app-2117813508364959520) and my [Upwork profile](https://www.upwork.com/freelancers/sunnate).
+
 ## Licence
 
 MIT. A personal project by Sunnatulla E.
